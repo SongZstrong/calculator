@@ -1,34 +1,31 @@
+import { absoluteUrl, SITE_DESCRIPTION, SITE_NAME, SITE_TITLE } from "@/lib/site";
+
 export default function StructuredData() {
-  // 使用静态数据，避免水合错误
   const structuredData = JSON.stringify({
     "@context": "https://schema.org",
     "@type": "WebSite",
-    "name": "Calculate Tools",
-    "url": "https://calculate-tools.com",
-    "description": "Free online calculator with basic operations, percentage calculations, and change rate calculations",
-    "potentialAction": {
-      "@type": "SearchAction",
-      "target": "https://calculate-tools.com/search?q={search_term_string}",
-      "query-input": "required name=search_term_string"
-    },
+    "name": SITE_TITLE,
+    "url": absoluteUrl("/"),
+    "description": SITE_DESCRIPTION,
     "publisher": {
       "@type": "Organization",
-      "name": "Calculate Tools",
-      "url": "https://calculate-tools.com"
+      "name": SITE_NAME,
+      "url": absoluteUrl("/")
     },
     "sameAs": [
-      "https://calculate-tools.com"
+      absoluteUrl("/")
     ]
   });
 
   const calculatorToolData = JSON.stringify({
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "Multi-Function Calculator",
+    "@type": "WebApplication",
+    "name": `${SITE_TITLE} Calculator Suite`,
     "applicationCategory": "CalculatorApplication",
     "operatingSystem": "Web Browser",
-    "url": "https://calculate-tools.com",
-    "description": "Free online calculator with basic operations, percentage calculations, and change rate calculations",
+    "url": absoluteUrl("/"),
+    "description": SITE_DESCRIPTION,
+    "isAccessibleForFree": true,
     "offers": {
       "@type": "Offer",
       "price": "0",

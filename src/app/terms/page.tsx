@@ -1,4 +1,15 @@
-'use client';
+import { createPageMetadata } from "@/lib/site";
+
+export const metadata = createPageMetadata({
+  title: "Terms of Service",
+  description:
+    "Terms of service for calculatewell.com and the use of its calculators, guides, and site materials.",
+  path: "/terms",
+  robots: {
+    index: false,
+    follow: true,
+  },
+});
 
 export default function TermsPage() {
   return (

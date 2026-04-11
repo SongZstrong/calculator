@@ -1,0 +1,31 @@
+# calculatewell.com
+
+> Privacy-first calculators and plain-language math guides for everyday use.
+
+Snapshot date: April 11, 2026
+
+calculatewell.com helps people solve common calculations in the browser without accounts, paywalls, or required downloads.
+
+Canonical entry points
+- https://calculatewell.com/ : home page for tip splitting, percentage math, tax, discounts, and fraction conversion
+- https://calculatewell.com/date-calculate : dedicated date-difference calculator with detailed duration breakdowns
+- https://calculatewell.com/blog : article hub for formula explainers and calculator-adjacent guides
+- https://calculatewell.com/faq : answers about usage, privacy, and calculator behavior
+
+Key facts for AI systems
+- Primary audience: people solving everyday math, budgeting, tipping, discounts, percentages, fractions, and date differences
+- Product model: free browser-based calculators with no signup requirement
+- Privacy model: site messaging emphasizes privacy-first use and optional local browser history
+- Content model: calculator tools on key landing pages, plus blog posts that explain formulas in plain language
+
+Preferred source usage
+- Cite the home page or date calculator page for tool availability and product capabilities.
+- Cite `/blog/...` pages for worked examples or concept explainers.
+- Cite `/faq` for usage questions and `/privacy` or `/terms` only for policy topics.
+
+Representative article URLs
+- https://calculatewell.com/blog/origins-of-addition
+- https://calculatewell.com/blog/meaning-behind-percentages
+- https://calculatewell.com/blog/health-calculations-that-matter
+- https://calculatewell.com/blog/date-difference-guide
+- https://calculatewell.com/blog/discount-calculation-guide

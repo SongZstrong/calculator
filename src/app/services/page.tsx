@@ -1,4 +1,15 @@
-'use client';
+import { createPageMetadata } from "@/lib/site";
+
+export const metadata = createPageMetadata({
+  title: "Services",
+  description:
+    "Overview of the calculator categories and support content published on calculatewell.com.",
+  path: "/services",
+  robots: {
+    index: false,
+    follow: true,
+  },
+});
 
 export default function ServicesPage() {
   const services = [

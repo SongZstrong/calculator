@@ -1,4 +1,15 @@
-'use client';
+import { createPageMetadata } from "@/lib/site";
+
+export const metadata = createPageMetadata({
+  title: "Privacy Policy",
+  description:
+    "Privacy policy for calculatewell.com covering cookies, browser storage, and service usage data.",
+  path: "/privacy",
+  robots: {
+    index: false,
+    follow: true,
+  },
+});
 
 export default function PrivacyPage() {
   return (

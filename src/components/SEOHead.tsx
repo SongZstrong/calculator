@@ -1,4 +1,5 @@
 import Head from 'next/head';
+import { SITE_NAME, SITE_TITLE, absoluteUrl } from '@/lib/site';
 
 interface SEOHeadProps {
   title?: string;
@@ -10,11 +11,11 @@ interface SEOHeadProps {
 }
 
 export default function SEOHead({
-  title = "Multi-Function Calculator - Free Online Math Tools | Calculate Tools",
-  description = "Free online calculator with basic operations, percentage calculations, and change rate calculations. Simple, fast, and accurate math tools for everyone.",
+  title = `${SITE_TITLE} - Free Online Math Tools`,
+  description = "Free online calculators and practical math guides for percentages, discounts, tax, dates, and everyday calculations.",
   keywords = "calculator, online calculator, percentage calculator, math tools, free calculator, calculation tools",
-  canonical = "https://calculate-tools.com",
-  ogImage = "https://calculate-tools.com/og-image.jpg",
+  canonical = absoluteUrl("/"),
+  ogImage = absoluteUrl("/images/blog/percentage-meaning.jpg"),
   ogType = "website"
 }: SEOHeadProps) {
   return (
@@ -22,7 +23,7 @@ export default function SEOHead({
       <title>{title}</title>
       <meta name="description" content={description} />
       <meta name="keywords" content={keywords} />
-      <meta name="author" content="Calculate Tools Team" />
+      <meta name="author" content={`${SITE_NAME} Team`} />
       <meta name="robots" content="index, follow" />
       <meta name="googlebot" content="index, follow" />
       
@@ -35,7 +36,7 @@ export default function SEOHead({
       <meta property="og:type" content={ogType} />
       <meta property="og:url" content={canonical} />
       <meta property="og:image" content={ogImage} />
-      <meta property="og:site_name" content="Calculate Tools" />
+      <meta property="og:site_name" content={SITE_NAME} />
       <meta property="og:locale" content="en_US" />
       
       {/* Twitter Card */}

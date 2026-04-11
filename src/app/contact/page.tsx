@@ -1,4 +1,15 @@
-'use client';
+import { createPageMetadata } from "@/lib/site";
+
+export const metadata = createPageMetadata({
+  title: "Contact",
+  description:
+    "Contact page for calculatewell.com feedback, bug reports, and general calculator questions.",
+  path: "/contact",
+  robots: {
+    index: false,
+    follow: true,
+  },
+});
 
 export default function ContactPage() {
   return (

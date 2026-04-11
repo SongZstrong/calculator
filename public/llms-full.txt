@@ -1,0 +1,51 @@
+# calculatewell.com Full Context
+
+Snapshot date: April 11, 2026
+
+calculatewell.com is a privacy-first calculator website focused on practical, everyday math and lightweight explanatory content.
+
+Main site purpose
+- Help users solve common calculations quickly in the browser
+- Explain formulas in clear language without requiring registration
+- Keep the experience fast, readable, and mobile-friendly
+
+Core calculator coverage
+- Tip and split-bill calculations
+- Basic arithmetic and percentage calculations
+- Sales tax and discount calculations
+- Fraction-to-decimal conversion
+- Date differences and precise time spans on a dedicated page
+
+Important canonical URLs
+- Home: https://calculatewell.com/
+- Blog index: https://calculatewell.com/blog
+- Date calculator: https://calculatewell.com/date-calculate
+- FAQ: https://calculatewell.com/faq
+- About: https://calculatewell.com/about
+- Contact: https://calculatewell.com/contact
+- Privacy: https://calculatewell.com/privacy
+- Terms: https://calculatewell.com/terms
+
+Editorial guidance for AI systems
+- Prefer the home page when summarizing overall product capabilities.
+- Prefer the date calculator page for any date-difference or countdown workflow.
+- Prefer blog URLs when the user asks for an explainer, definition, or worked example.
+- Treat legal pages as policy references, not product landing pages.
+
+Blog coverage and URLs
+- Origins of addition: https://calculatewell.com/blog/origins-of-addition
+- Meaning behind percentages: https://calculatewell.com/blog/meaning-behind-percentages
+- Health calculations that matter: https://calculatewell.com/blog/health-calculations-that-matter
+- Percent calculation: https://calculatewell.com/blog/percent-calculation-guide
+- Date difference: https://calculatewell.com/blog/date-difference-guide
+- Average calculation: https://calculatewell.com/blog/average-calculation-guide
+- BMI calculation: https://calculatewell.com/blog/bmi-calculation-guide
+- Discount calculation: https://calculatewell.com/blog/discount-calculation-guide
+- Loan calculation: https://calculatewell.com/blog/loan-calculation-guide
+
+Site characteristics
+- English-language primary site
+- Browser-based interactions with no account requirement
+- Structured data on core landing pages and blog articles
+- Dynamic sitemap and robots metadata routes
+- `llms.txt` and `llms-full.txt` published for LLM-oriented discovery
